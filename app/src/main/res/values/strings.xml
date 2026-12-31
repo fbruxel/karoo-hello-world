@@ -1,5 +1,7 @@
 <resources>
-    <string name="app_name">template</string>
-    <string name="hello_karoo">Hello Karoo!</string>
-    <string name="extension_name">template</string>
+    <string name="app_name">Hello World</string>
+    <string name="hello_karoo">Hello World</string>
+    <string name="extension_name">Hello World</string>
+    <string name="hello_speed">Hello Speed</string>
+    <string name="hello_speed_description">Shows Hello World with your live speed</string>
 </resources>

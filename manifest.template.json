@@ -1,0 +1,11 @@
+{
+  "label": "Hello World",
+  "packageName": "io.github.fbruxel.karoohello",
+  "iconUrl": "https://github.com/fbruxel/karoo-hello-world/releases/latest/download/karoo-hello-world.png",
+  "latestApkUrl": "https://github.com/fbruxel/karoo-hello-world/releases/latest/download/karoo-hello-world.apk",
+  "latestVersion": "__VERSION__",
+  "latestVersionCode": __VERSION_CODE__,
+  "developer": "fbruxel",
+  "description": "Hello World for Hammerhead Karoo: one data field that shows Hello World with your live speed in km/h. A first test extension built from the official karoo-ext template.",
+  "tags": ["test"]
+}

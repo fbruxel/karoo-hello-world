@@ -1,11 +1,11 @@
-package io.hammerhead.karooexttemplate
+package io.github.fbruxel.karoohello
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.setContent
 import io.hammerhead.karooext.KarooSystemService
-import io.hammerhead.karooexttemplate.screens.MainScreen
-import io.hammerhead.karooexttemplate.theme.AppTheme
+import io.github.fbruxel.karoohello.screens.MainScreen
+import io.github.fbruxel.karoohello.theme.AppTheme
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {

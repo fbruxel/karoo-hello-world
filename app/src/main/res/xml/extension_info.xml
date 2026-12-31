@@ -2,7 +2,12 @@
 <ExtensionInfo
     displayName="@string/extension_name"
     icon="@drawable/ic_launcher_foreground"
-    id="template-id"
+    id="hello-world"
     scansDevices="false">
-    <!-- DataType ... -->
+    <DataType
+        description="@string/hello_speed_description"
+        displayName="@string/hello_speed"
+        graphical="true"
+        icon="@drawable/ic_launcher_foreground"
+        typeId="hello-speed" />
 </ExtensionInfo>

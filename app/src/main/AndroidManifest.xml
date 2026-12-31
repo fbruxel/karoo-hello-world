@@ -9,6 +9,9 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.AppCompat">
+        <meta-data
+            android:name="MANIFEST_URL"
+            android:value="https://github.com/fbruxel/karoo-hello-world/releases/latest/download/manifest.json" />
         <activity
             android:name=".MainActivity"
             android:exported="true">
@@ -19,7 +22,7 @@
         </activity>
 
         <service
-            android:name=".extension.TemplateExtension"
+            android:name=".extension.HelloWorldExtension"
             android:exported="true"
             tools:ignore="ExportedService">
             <intent-filter>

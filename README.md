@@ -9,14 +9,21 @@ live speed in km/h. Opening the app shows the same greeting and speed.
 
 ## Install on a Karoo
 
-Easiest (Karoo 3, via the Hammerhead Companion app):
+Easiest (Karoo 3, via the Hammerhead Companion app — per Hammerhead's
+sideloading guide, the Companion app accepts an APK file or a URL to an APK,
+not a manifest):
 
-1. In the Companion app, use the sideload / install-from-URL option and give it
-   this manifest URL:
-   `https://github.com/fbruxel/karoo-hello-world/releases/latest/download/manifest.json`
-2. Confirm the install prompt on the Karoo.
-3. On the Karoo: Settings → Extensions → enable **Hello World**, then add the
+1. On your phone's browser, open the APK link:
+   `https://github.com/fbruxel/karoo-hello-world/releases/latest/download/karoo-hello-world.apk`
+2. Long-press the link (or download the APK and share the file) and select
+   the **Hammerhead Companion** app from the share menu.
+3. The Companion app shows a Transferring screen and an Install screen
+   appears on the Karoo — tap **Install** on the Karoo.
+4. On the Karoo: Settings → Extensions → enable **Hello World**, then add the
    **Hello Speed** field to a data page in your ride profile.
+
+The `manifest.json` in each release (and the MANIFEST_URL meta-data in the
+APK) is what the Karoo uses to detect future updates once installed.
 
 Or download `karoo-hello-world.apk` from the
 [latest release](https://github.com/fbruxel/karoo-hello-world/releases/latest)
